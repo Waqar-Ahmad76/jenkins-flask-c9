@@ -1,3 +1,4 @@
+name: jenkins-flask-c9
 services:
   web:
     build: .
