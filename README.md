@@ -4,7 +4,7 @@ A small Flask web app that counts page visits in PostgreSQL. Both run in Docker 
 
 Built as the Class 9 hands-on project in the **Plus W** IT training course at **Pak-Japan Centre**. The app started out deliberately broken, and the goal was to find and fix every bug by reading Docker's own error messages.
 
-**Read LinkedIn Post [Here](https://lnkd.in/p/dmK4ARuR)**
+**Read LinkedIn Post [Here](https://lnkd.in/p/dq3vwKYx)**
 
 ## Architecture
 
