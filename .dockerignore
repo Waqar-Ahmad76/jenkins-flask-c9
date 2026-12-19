@@ -1,0 +1,19 @@
+# Secrets: must never be baked into the image
+.env
+
+# Git metadata and repo-only files
+.git
+.gitignore
+.dockerignore
+README.md
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Deployment files the app doesn't need at run time
+docker-compose.yml
+Jenkinsfile
