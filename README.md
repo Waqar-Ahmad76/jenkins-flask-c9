@@ -8,15 +8,15 @@ Built as the Class 9 hands-on project in the **Plus W** IT training course at **
 
 ```mermaid
 flowchart LR
-    Dev[Edit code on GitHub] -->|push| GH[GitHub repo]
-    GH -->|webhook| J[Jenkins on EC2 host]
-    J -->|git clone| WS[Jenkins workspace]
-    J -->|docker compose build + up -d| DC[Docker Compose]
-    DC --> Web[flask-app container<br/>gunicorn :5000]
-    DC --> DB[flask-db container<br/>PostgreSQL 16]
-    DB --- Vol[(pgdata volume)]
-    User[Browser] -->|:5000| Web
-    Web -->|DB_HOST=db| DB
+    Dev["Edit code on GitHub"] -->|"push"| GH["GitHub repo"]
+    GH -->|"webhook"| J["Jenkins on EC2 host"]
+    J -->|"git clone"| WS["Jenkins workspace"]
+    J -->|"compose build and up"| DC["Docker Compose"]
+    DC --> Web["flask-app container<br/>gunicorn on port 5000"]
+    DC --> DB["flask-db container<br/>PostgreSQL 16"]
+    DB --- Vol[("pgdata volume")]
+    User["Browser"] -->|"port 5000"| Web
+    Web -->|"host db"| DB
 ```
 
 ## Tech stack
