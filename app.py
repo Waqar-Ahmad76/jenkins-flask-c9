@@ -30,7 +30,7 @@ def index():
             count = cur.fetchone()[0]
     conn.close()
     return (
-        "<h1>Hello from Flask + PostgreSQL!</h1>"
+        "<h1>Hello from Flask + PostgreSQL! with Jenkins CI/CD</h1>"
         f"<p>This page has been visited {count} times.</p>"
     )
 
